@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study Focus</string>
+    <string name="accessibility_label">Study Focus Mode</string>
+    <string name="accessibility_description">During study sessions only, closes the apps you selected. Reads only the name of the app on screen: not your messages, text, passwords or anything you type. Nothing is sent off your phone.</string>
+</resources>
